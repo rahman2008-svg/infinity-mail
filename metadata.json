@@ -1,0 +1,6 @@
+{
+  "name": "Infinity Mail+",
+  "description": "A high-fidelity Microsoft Outlook clone named Infinity Mail+ featuring smart AI assistance, unified inboxes, calendar management, and comprehensive email tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
